@@ -1,5 +1,5 @@
 <!-- #toc -->
-* [test](#test)
+
 * [slack Email appとは](#slack-email-app%E3%81%A8%E3%81%AF)
 * [slackとGmail連携の設定の流れ](#slack%E3%81%A8gmail%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%81%AE%E6%B5%81%E3%82%8C)
 * [連携できないEmailの条件](#%E9%80%A3%E6%90%BA%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84email%E3%81%AE%E6%9D%A1%E4%BB%B6)
@@ -58,6 +58,5 @@ Gmailと連携したかどうかを確認をするのに、テストメールを
   - https://syskey.slack.com/apps/new/A0F81496D-email
 
 
-test<a id="test"></a>
----
-あいうえお
+
+
