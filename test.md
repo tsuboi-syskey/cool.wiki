@@ -4,6 +4,8 @@
 * slackとGmail連携の設定の流れ
 * 連携できないEmailの条件
 
+---
+
 以下のファイルには、キャプチャがあります。  
 https://docs.google.com/spreadsheets/d/1bEED-0cpVoZrBX8u2SzwjphkHHEfpbJioSKrp4g2ofQ/edit?usp=sharing
 
