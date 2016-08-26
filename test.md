@@ -6,11 +6,14 @@
 
 ---
 
-以下のファイルには、キャプチャがあります。  
-https://docs.google.com/spreadsheets/d/1bEED-0cpVoZrBX8u2SzwjphkHHEfpbJioSKrp4g2ofQ/edit?usp=sharing
-
+- slackをGmailに連携するとできること
+  - Gmailのメールをすべて、slackのチャンネルに通知することができます。
+  - Gmailのフィルタによって、slackのチャンネルに通知することができます。
 
 **slackとGmailは、いい感じに連携できます。**
+
+以下のファイルには、slackとキャプチャがあります。  
+https://docs.google.com/spreadsheets/d/1bEED-0cpVoZrBX8u2SzwjphkHHEfpbJioSKrp4g2ofQ/edit?usp=sharing
 
 
 slack Email appとは
@@ -41,7 +44,8 @@ Gmailと連携したかどうかを確認をするのに、テストメールを
 
 
 
-# 連携できないEmailの条件
+連携できないEmailの条件
+---
 - 一つのメールのヘッダーとボディが　512kb以上であるとダメ。
 - 一つのメールの25mb以上だとダメ。
 - １つのメールにつき、最大20の添付ファイル。
