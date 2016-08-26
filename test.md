@@ -7,7 +7,7 @@
 <!-- /toc -->
 
 
-以下のファイルには、キャプチャがあります。
+以下のファイルには、キャプチャがあります。  
 https://docs.google.com/spreadsheets/d/1bEED-0cpVoZrBX8u2SzwjphkHHEfpbJioSKrp4g2ofQ/edit?usp=sharing
 
 
