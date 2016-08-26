@@ -1,11 +1,8 @@
-<!-- #toc -->
-
-* [slack Email appとは](#slack-email-app%E3%81%A8%E3%81%AF)
-* [slackとGmail連携の設定の流れ](#slack%E3%81%A8gmail%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%81%AE%E6%B5%81%E3%82%8C)
-* [連携できないEmailの条件](#%E9%80%A3%E6%90%BA%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84email%E3%81%AE%E6%9D%A1%E4%BB%B6)
-
-<!-- /toc -->
-
+目次
+---
+* slack Email appとは
+* slackとGmail連携の設定の流れ
+* 連携できないEmailの条件
 
 以下のファイルには、キャプチャがあります。  
 https://docs.google.com/spreadsheets/d/1bEED-0cpVoZrBX8u2SzwjphkHHEfpbJioSKrp4g2ofQ/edit?usp=sharing
